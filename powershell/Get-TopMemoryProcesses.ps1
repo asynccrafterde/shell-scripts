@@ -1,0 +1,1 @@
+Get-Process | Sort-Object WS -Descending | Select-Object -First 5 Name,WS
